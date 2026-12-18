@@ -1,6 +1,15 @@
-# Thesis Proposal Craft (`thesis-proposal-craft`)
+# 工科开题报告精修与绘图助手（Thesis Proposal Craft）
 
-> 一套面向**工科研究生（机械、控制、自动化、电气、仪器、电子、计算机、材料、航空航天等）**的开源 Agent Skill：专注解决开题报告、中期报告与学位论文写作中的**英文翻译腔、大模型 AI 味、概念晦涩、章节写反、流程图割裂、Word 排版崩坏**六大痛点。
+<p align="left">
+  <img src="https://img.shields.io/badge/Agent_Skill-Antigravity_%7C_Claude_Code_%7C_Codex_%7C_Cursor-2563EB" alt="Agent Skill" />
+  <img src="https://img.shields.io/badge/Python-3.8%2B_%E9%9B%B6%E4%BE%9D%E8%B5%96-16A34A" alt="Python Zero Dependency" />
+  <img src="https://img.shields.io/badge/%E5%B7%A5%E7%A8%8B%E7%BB%98%E5%9B%BE-Visio_300DPI_%7C_GDI%2B-D97706" alt="300 DPI Diagrams" />
+  <img src="https://img.shields.io/badge/License-MIT-64748B" alt="MIT License" />
+</p>
+
+> **专治英文翻译腔 × 一眼 AI 味 × 流程图“平行烟囱” × Word 排版崩坏｜全工科研究生通用开源 Agent Skill**
+>
+> 面向机械、控制、自动化、电气、仪器、电子、计算机、材料、航空航天等全体工科研究生，沉淀自多轮导师严审实战，覆盖**中文学术去翻译腔与去 AI 味、外行评委视角去歧义、章节结构重构、Visio 300 DPI 自动画闭环流程图、以及 Word（`.docx`）无损格式终检**全流程。
 
 ---
 
